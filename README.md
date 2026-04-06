@@ -1,2 +1,1 @@
 Lei Feng
-7
